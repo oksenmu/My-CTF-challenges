@@ -1,0 +1,1 @@
+flag = b"wack{Y0U_WH3r3_8451C41Y_61V3N_7H3_K3Y}"
